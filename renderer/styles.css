@@ -1,0 +1,205 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 20px;
+  background-color: #1e293b;
+  color: #f8fafc;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.container {
+  max-width: 480px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Cabeçalho */
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid #334155;
+  padding-bottom: 12px;
+}
+
+.topo h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* Formulário */
+#formulario {
+  background-color: #263345;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.campo label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #cbd5e1;
+}
+
+.campo input {
+  width: 100%;
+  padding: 8px 4px;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1.5px solid #475569;
+  border-radius: 0;
+  color: #ffffff;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.campo input::placeholder {
+  color: #64748b;
+}
+
+.campo input:focus {
+  border-bottom-color: #10b981;
+}
+
+#formulario button[type="submit"] {
+  width: 100%;
+  padding: 11px;
+  margin-top: 6px;
+  background-color: #10b981;
+  color: #06281e;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#formulario button[type="submit"]:hover {
+  background-color: #059669;
+  color: #ffffff;
+}
+
+.mensagem {
+  margin: 0;
+  padding: 8px 10px;
+  background-color: rgba(239, 68, 68, 0.15);
+  border: 1px solid #ef4444;
+  border-radius: 6px;
+  color: #fca5a5;
+  font-size: 0.85rem;
+}
+
+/* Seção de Contatos */
+.cabecalho-lista {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.cabecalho-lista h2 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #cbd5e1;
+}
+
+.contador-badge {
+  background-color: rgba(16, 185, 129, 0.15);
+  color: #10b981;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.vazio {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+#lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#lista li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  background-color: #263345;
+  border: 1px solid #334155;
+  border-radius: 8px;
+}
+
+/* Bolinha com a inicial */
+.inicial {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #10b981;
+  color: #06281e;
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Nome e telefone */
+#lista li > div {
+  flex: 1;
+  min-width: 0;
+}
+
+#lista li .nome {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #ffffff;
+}
+
+#lista li .telefone {
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+/* Botão Excluir */
+.btn-excluir {
+  background-color: #ef4444;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.btn-excluir:hover {
+  background-color: #dc2626;
+}

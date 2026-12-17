@@ -1,0 +1,39 @@
+{
+  "name": "agenda-de-contatos",
+  "productName": "Agenda de Contatos",
+  "version": "1.0.0",
+  "description": "Agenda de contatos feita com Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "dist": "electron-builder --win nsis --x64"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^26.18.0"
+  },
+  "author": "Aluno",
+  "build": {
+    "appId": "br.aula.agenda-de-contatos",
+    "productName": "Agenda de Contatos",
+    "files": [
+      "main.js",
+      "preload.js",
+      "service.js",
+      "repositorio.js",
+      "renderer/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "directories": {
+      "output": "dist"
+    }
+  }
+}
